@@ -77,8 +77,6 @@ body::after{
 .brand:hover .brand-mark{transform:rotate(-8deg)}
 .brand-name{font-weight:600;font-size:14.5px;line-height:1.25}
 .brand-name small{display:block;font-weight:500;font-size:11px;color:var(--mut);letter-spacing:.06em}
-.brand-photo{overflow:hidden}
-.brand-photo img{width:100%;height:100%;object-fit:cover;border-radius:6px}
 .nav-links{display:flex;gap:4px;margin-left:auto}
 .nav-link{
   position:relative;padding:9px 13px;font-size:13.5px;font-weight:500;color:var(--mut);
@@ -166,7 +164,7 @@ body::after{
 .hero-status{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;background:#fff;border:1px solid var(--line);border-radius:6px;font-size:12px;font-weight:600;color:var(--ok)}
 .hero-title{
   font-family:var(--disp);font-weight:600;text-transform:uppercase;line-height:.94;
-  font-size:clamp(44px,7.4vw,104px);letter-spacing:.005em;color:var(--navy);
+  font-size:clamp(58px,11.6vw,150px);letter-spacing:.005em;color:var(--navy);
   margin-top:22px;white-space:nowrap;overflow:hidden;padding-block:.04em .06em;
 }
 .hero-title span{display:inline-block}
@@ -179,7 +177,6 @@ body::after{
 }
 .hero-lead{max-width:560px;margin-top:24px;font-size:clamp(15px,1.4vw,17px);color:var(--mut)}
 .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
-.hero-ctas .btn{min-width:176px;justify-content:center}
 .hero-facts{display:flex;margin-top:44px;border-top:1px solid var(--line);max-width:600px}
 .hf{flex:1;padding:18px 18px 0 0}
 .hf + .hf{padding-left:18px;border-left:1px solid var(--line)}
@@ -192,7 +189,7 @@ body::after{
 .js .hero-visual{animation:fadeUp .9s .45s cubic-bezier(.2,.7,.2,1) both}
 .arch{
   position:relative;width:clamp(250px,28vw,350px);aspect-ratio:340/452;
-  border-radius:10px;overflow:hidden;background:linear-gradient(160deg,var(--navy2),var(--navy) 55%,#0E3A46);
+  border-radius:999px 999px 10px 10px;overflow:hidden;background:linear-gradient(160deg,var(--navy2),var(--navy) 55%,#0E3A46);
   box-shadow:var(--shadow);border:1px solid var(--line);
 }
 .arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:3}
@@ -207,7 +204,7 @@ body::after{
   display:grid;place-items:center;box-shadow:0 14px 30px -16px rgba(11,27,54,.4);
 }
 .orbit svg.ring{position:absolute;inset:6px;animation:spin 22s linear infinite}
-.orbit .orbit-core{font-family:var(--disp);font-weight:600;font-size:19px;letter-spacing:.08em;color:var(--navy)}
+.orbit .orbit-core{font-family:var(--serif);font-style:italic;font-size:23px;color:var(--navy)}
 @keyframes spin{to{transform:rotate(360deg)}}
 .name-card{
   position:absolute;right:-16px;bottom:60px;z-index:4;background:var(--navy);color:#fff;
@@ -446,10 +443,9 @@ body::after{
 .pack::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--pac);transition:height .3s}
 .pack:hover{transform:translateY(-8px);box-shadow:0 34px 60px -22px rgba(0,0,0,.55)}
 .pack:hover::before{height:9px}
-.pack-badge{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
-.pack-badge .badge{white-space:nowrap}
+.pack-badge{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .pack-badge .badge{background:var(--pacSoft);color:var(--ink)}
-.pack-hot{margin-left:auto;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--warn);background:#FCF0D2;padding:5px 9px;border-radius:5px}
+.pack-hot{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--warn);background:#FCF0D2;padding:5px 9px;border-radius:5px}
 .pack h3{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:25px;color:var(--navy);margin-top:18px;line-height:1.1}
 .pack-for{font-size:13px;color:var(--mut);margin-top:9px;min-height:60px}
 .pack-price{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
@@ -530,12 +526,11 @@ body::after{
 /* ============================================================
    КОНТАКТЫ
    ============================================================ */
-.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .contact-card{background:#fff;border:1px solid var(--line);padding:26px;transition:transform .35s,box-shadow .35s,border-color .35s}
 .contact-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--sky)}
 .cc-ic{width:46px;height:46px;border-radius:8px;background:var(--mist);display:grid;place-items:center;margin-bottom:18px}
 .cc-ic svg{width:22px;height:22px;stroke:var(--navy)}
-.cc-ic.cc-mono{font-family:var(--disp);font-weight:600;font-size:13.5px;letter-spacing:.06em;color:var(--navy)}
 .cc-label{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
 .cc-value{font-size:18px;font-weight:600;color:var(--navy);margin-top:6px;word-break:break-word}
 .cc-actions{display:flex;align-items:center;justify-content:space-between;margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
@@ -557,7 +552,6 @@ body::after{
 .fm-item b{display:block;font-size:14.5px;font-weight:600}
 .fm-item p{font-size:12.5px;color:var(--mutD);margin-top:4px;line-height:1.55}
 .fm-promise{margin-top:26px;padding-top:20px;border-top:1px solid var(--lineD);font-size:13.5px;color:var(--mutD);display:flex;align-items:center;gap:10px}
-.fm-solo{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(20px,2.4vw,28px);line-height:1.5;color:#fff;text-align:center}
 /* ============================================================
    ФУТЕР
    ============================================================ */
@@ -678,16 +672,17 @@ footer{background:var(--navy);color:#fff;overflow:clip}
   <div class="nav-progress" id="scrollProgress"></div>
   <div class="container nav-inner">
     <a class="brand" href="#hero" aria-label="На главную">
-      <span class="brand-mark brand-photo"><img src="media/Мой аватар 600_600.jpg" alt="Анастасия Мишура"></span>
-      <span class="brand-name">Анастасия Мишура<small>веб-дизайн · Figma · Tilda</small></span>
+      <span class="brand-mark">ам</span>
+      <span class="brand-name">Анастасия Мишура<small>веб-дизайн · Tilda</small></span>
     </a>
     <nav class="nav-links" aria-label="Разделы">
       <a class="nav-link" href="#about">Обо мне</a>
       <a class="nav-link" href="#cases">Кейсы</a>
       <a class="nav-link" href="#process">Процесс</a>
-      <a class="nav-link" href="#packages">Услуги</a>
+      <a class="nav-link" href="#packages">Пакеты</a>
+      <a class="nav-link" href="#contacts">Контакты</a>
     </nav>
-    <a class="nav-cta" href="#contacts">Контакты</a>
+    <a class="nav-cta" href="#contacts">Обсудить проект</a>
     <button class="burger" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню">
       <svg class="ic-menu" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
       <svg class="ic-x" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -698,8 +693,9 @@ footer{background:var(--navy);color:#fff;overflow:clip}
   <a href="#about">Обо мне</a>
   <a href="#cases">Кейсы</a>
   <a href="#process">Процесс</a>
-  <a href="#packages">Услуги и цены</a>
-  <a href="#contacts">Контакты →</a>
+  <a href="#packages">Пакеты и цены</a>
+  <a href="#contacts">Контакты</a>
+  <a href="#contacts">Обсудить проект →</a>
 </nav>
 
 <main>
@@ -711,41 +707,54 @@ footer{background:var(--navy);color:#fff;overflow:clip}
       <div class="hero-copy">
         <div class="hero-eyebrow hero-fade hf1">
           <span>Анастасия Мишура — веб-дизайнер</span>
-          <span class="hero-status"><i class="dot"></i>самозанятая</span>
+          <span class="hero-status"><i class="dot"></i>открыта к новым проектам</span>
         </div>
-        <h1 class="hero-title" aria-label="ПОРТФОЛИО">
-          <span style="--i:0">П</span><span style="--i:1">О</span><span style="--i:2">Р</span><span style="--i:3">Т</span><span style="--i:4">Ф</span><span style="--i:5">О</span><span style="--i:6">Л</span><span style="--i:7">И</span><span style="--i:8">О</span>
+        <h1 class="hero-title" aria-label="PORTFOLIO">
+          <span style="--i:0">P</span><span style="--i:1">O</span><span style="--i:2">R</span><span style="--i:3">T</span><span class="hollow" style="--i:4">F</span><span class="hollow" style="--i:5">O</span><span class="hollow" style="--i:6">L</span><span class="hollow" style="--i:7">I</span><span class="hollow" style="--i:8">O</span>
         </h1>
-        <p class="hero-lead hero-fade hf2">Проекты, создающиеся на основе задач вашего бизнеса.</p>
+        <p class="hero-serif hero-fade hf2">«сайты, которые работают на ваш бизнес»</p>
+        <p class="hero-lead hero-fade hf2">Лендинги, интернет-магазины и многостраничные сайты: от текстового прототипа до запуска на Tilda. Дизайн опирается на задачу бизнеса — благодаря опыту в маркетинге и аналитике.</p>
         <div class="hero-ctas hero-fade hf3">
-          <a class="btn btn-primary" href="#packages">Услуги</a>
-          <a class="btn btn-ghost" href="#cases">Кейсы</a>
+          <a class="btn btn-primary" href="#cases">Смотреть кейсы
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v14M6 13l6 6 6-6"/></svg></a>
+          <a class="btn btn-ghost" href="#packages">Пакеты и цены</a>
         </div>
         <div class="hero-facts hero-fade hf4">
           <div class="hf"><b>2+</b><span>года в маркетинге крупного предприятия</span></div>
           <div class="hf"><b>1+</b><span>год в аналитике и отчётности</span></div>
+          <div class="hf"><b>8</b><span>этапов работы — прозрачно для вас</span></div>
         </div>
       </div>
       <div class="hero-visual">
         <figure class="arch">
-          <img src="media/Мой аватар 600_600.jpg" alt="Анастасия Мишура — веб-дизайнер">
+          <!-- ЗАГЛУШКА ФОТО: положите рядом с HTML файл photo.jpg — он подставится сам,
+               либо замените блок .arch-ph на <img src="ваше-фото.jpg" alt="Анастасия Мишура"> -->
+          <img src="photo.jpg" alt="Анастасия Мишура — веб-дизайнер" onerror="this.remove()">
+          <div class="arch-ph" aria-hidden="true">
+            <svg viewBox="0 0 340 460" fill="rgba(255,255,255,.16)"><circle cx="170" cy="158" r="60"/><path d="M56 460c0-76 51-126 114-126s114 50 114 126v14H56z"/></svg>
+            <figcaption><i>здесь будет моё фото</i><small>Анастасия Мишура</small></figcaption>
+          </div>
         </figure>
         <div class="orbit" aria-hidden="true">
           <svg class="ring" viewBox="0 0 120 120">
             <defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
             <text font-size="10.5" letter-spacing="2.6" fill="#0B1B36" font-family="Inter,sans-serif" font-weight="600">
-              <textPath href="#circ">ВЕБ-ДИЗАЙН • FIGMA • TILDA • ИИ •</textPath>
+              <textPath href="#circ">ВЕБ-ДИЗАЙН • FIGMA • TILDA • САЙТЫ •</textPath>
             </text>
           </svg>
-          <span class="orbit-core">АМ</span>
+          <span class="orbit-core">ам</span>
         </div>
         <div class="name-card">
           <b>Анастасия Мишура</b>
           <span>веб-дизайнер · маркетолог</span>
-          <span class="onair"><i class="dot"></i>ГОТОВА К РАБОТЕ</span>
+          <span class="onair"><i class="dot"></i>НА СВЯЗИ</span>
         </div>
       </div>
     </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 4v14M6 13l6 6 6-6"/></svg>
+    листайте вниз
   </div>
 </section>
 
@@ -761,9 +770,9 @@ footer{background:var(--navy);color:#fff;overflow:clip}
 <section class="sec" id="about" data-spy>
   <div class="container">
     <div class="sec-head reveal">
-      <div class="eyebrow"><span class="sec-num">01</span><span class="eyebrow-line"></span><span>обо мне</span></div>
+      <div class="eyebrow"><span class="sec-num">01</span><span class="eyebrow-line"></span><span>About · обо мне</span></div>
       <div class="sec-title-row">
-        <h2 class="sec-title">Кто я</h2>
+        <h2 class="sec-title">Обо мне</h2>
         <p class="sec-serif">«дизайн с мышлением маркетолога и точностью аналитика»</p>
       </div>
     </div>
@@ -803,15 +812,16 @@ footer{background:var(--navy);color:#fff;overflow:clip}
 <section class="sec cases" id="cases" data-spy>
   <div class="container">
     <div class="sec-head reveal">
-      <div class="eyebrow"><span class="sec-num">02</span><span class="eyebrow-line"></span><span>проекты</span></div>
+      <div class="eyebrow"><span class="sec-num">02</span><span class="eyebrow-line"></span><span>Case study · проекты</span></div>
       <div class="sec-title-row">
-        <h2 class="sec-title">Проекты</h2>
-        <p class="sec-serif">«от лендингов до интернет-магазинов»</p>
+        <h2 class="sec-title">Кейсы</h2>
+        <p class="sec-serif">«от гостевых домов до интернет-магазинов — пять разных задач»</p>
+        <span class="cases-count">5 проектов</span>
       </div>
     </div>
 
     <!-- КЕЙС 1 · ВИКТОРИЯ -->
-    <article class="case" style="--acc:#2E6DA4;--accSoft:#E3EEF9">
+    <article class="case" style="--acc:#F0B429;--accSoft:#FCF0D2">
       <div class="case-grid">
         <div class="case-visual reveal">
           <div class="browser">
@@ -837,11 +847,14 @@ footer{background:var(--navy);color:#fff;overflow:clip}
                   <div class="v-go">Узнать стоимость</div>
                 </div>
               </div>
-              <img class="shot" src="media/Виктория гостевой дом.jpg" alt="Скриншот лендинга гостевого дома «Виктория»" loading="lazy" onerror="this.remove()">
+              <!-- Если положить рядом файл «Виктория гостевой дом.jpg», он заменит превью -->
+              <img class="shot" src="Виктория гостевой дом.jpg" alt="Скриншот лендинга гостевого дома «Виктория»" loading="lazy" onerror="this.remove()">
             </div>
           </div>
         </div>
         <div class="case-copy reveal" style="--d:.1s">
+          <span class="case-index" aria-hidden="true">01</span>
+          <p class="case-meta">Веб-дизайн · Анастасия Мишура</p>
           <h3>Гостевой дом «Виктория»</h3>
           <span class="badge case-type">Лендинг · мобильный трафик</span>
           <p class="case-task">Разработан лендинг для гостевого дома, заточенный под мобильный трафик, — чтобы гостям было удобно бронировать с телефона. Форма расчёта стоимости — прямо на первом экране.</p>
@@ -887,11 +900,14 @@ footer{background:var(--navy);color:#fff;overflow:clip}
                 </svg>
                 <div class="f-glass"><div>Защита<br>от влаги</div><div>Мощный<br>аккумулятор</div><div>Эргономичный<br>дизайн</div></div>
               </div>
-              <img class="shot" src="media/Фитнес-трекеры.jpg" alt="Скриншот лендинга категории фитнес-трекеров" loading="lazy" onerror="this.remove()">
+              <!-- Если положить рядом файл «Фитнес-трекеры.jpg», он заменит превью -->
+              <img class="shot" src="Фитнес-трекеры.jpg" alt="Скриншот лендинга категории фитнес-трекеров" loading="lazy" onerror="this.remove()">
             </div>
           </div>
         </div>
         <div class="case-copy reveal" style="--d:.1s">
+          <span class="case-index" aria-hidden="true">02</span>
+          <p class="case-meta">Веб-дизайн · Анастасия Мишура</p>
           <h3>Лендинг для интернет-магазина</h3>
           <span class="badge case-type">Интернет-магазин · категория</span>
           <p class="case-task">Создана целевая страница для категории фитнес-трекеров: наглядное представление линейки товаров и помощь покупателю в выборе. Ключевые преимущества — на первом экране.</p>
@@ -902,7 +918,7 @@ footer{background:var(--navy);color:#fff;overflow:clip}
     </article>
 
     <!-- КЕЙС 3 · ЭКО-ОТЕЛЬ -->
-    <article class="case" style="--acc:#2E6DA4;--accSoft:#E3EEF9">
+    <article class="case" style="--acc:#2F7D32;--accSoft:#E2F0E2">
       <div class="case-grid">
         <div class="case-visual reveal">
           <div class="browser">
@@ -938,11 +954,14 @@ footer{background:var(--navy);color:#fff;overflow:clip}
                 <div class="e-copy"><h4>Эко-отель «Домики в лесу»</h4><p>Охраняемая территория с великолепными видами.</p></div>
                 <div class="e-btn">Забронировать номер</div>
               </div>
-              <img class="shot" src="media/Эко отель Домики в лесу.png" alt="Скриншот лендинга эко-отеля «Домики в лесу»" loading="lazy" onerror="this.remove()">
+              <!-- Если положить рядом файл «Эко отель Домики в лесу.png», он заменит превью -->
+              <img class="shot" src="Эко отель Домики в лесу.png" alt="Скриншот лендинга эко-отеля «Домики в лесу»" loading="lazy" onerror="this.remove()">
             </div>
           </div>
         </div>
         <div class="case-copy reveal" style="--d:.1s">
+          <span class="case-index" aria-hidden="true">03</span>
+          <p class="case-meta">Веб-дизайн · Анастасия Мишура</p>
           <h3>Эко-отель «Домики в лесу»</h3>
           <span class="badge case-type">Лендинг · атмосфера</span>
           <p class="case-task">Хотелось передать в дизайне атмосферу спокойного отдыха на природе: чтобы ещё до бронирования человек почувствовал — здесь можно выдохнуть и побыть наедине с собой.</p>
@@ -953,7 +972,7 @@ footer{background:var(--navy);color:#fff;overflow:clip}
     </article>
 
     <!-- КЕЙС 4 · ЗЕЛЁНЫЙ УГОЛОК -->
-    <article class="case rev" style="--acc:#2E6DA4;--accSoft:#E3EEF9">
+    <article class="case rev" style="--acc:#58B85C;--accSoft:#E5F5E6">
       <div class="case-grid">
         <div class="case-visual reveal">
           <div class="browser">
@@ -982,11 +1001,14 @@ footer{background:var(--navy);color:#fff;overflow:clip}
                 </svg>
                 <div class="g-btns"><b>Смотреть растения</b><u>Советы по уходу</u></div>
               </div>
-              <img class="shot" src="media/Ваш зелёный уголок.jpg" alt="Скриншот сайта-витрины «Ваш зелёный уголок»" loading="lazy" onerror="this.remove()">
+              <!-- Если положить рядом файл «Ваш зелёный уголок.jpg», он заменит превью -->
+              <img class="shot" src="Ваш зелёный уголок.jpg" alt="Скриншот сайта-витрины «Ваш зелёный уголок»" loading="lazy" onerror="this.remove()">
             </div>
           </div>
         </div>
         <div class="case-copy reveal" style="--d:.1s">
+          <span class="case-index" aria-hidden="true">04</span>
+          <p class="case-meta">Веб-дизайн · Анастасия Мишура</p>
           <h3>Цифровая витрина «Ваш зелёный уголок»</h3>
           <span class="badge case-type">Многостраничный сайт · каталог</span>
           <p class="case-task">Задача: создать каталог уличных растений и подборку советов для начинающих цветоводов — без функционала покупки.</p>
@@ -998,7 +1020,7 @@ footer{background:var(--navy);color:#fff;overflow:clip}
     </article>
 
     <!-- КЕЙС 5 · ЛАПУШКИ -->
-    <article class="case" style="--acc:#2E6DA4;--accSoft:#E3EEF9">
+    <article class="case" style="--acc:#B0705A;--accSoft:#F6E7E0">
       <div class="case-grid">
         <div class="case-visual reveal">
           <div class="browser">
@@ -1055,11 +1077,14 @@ footer{background:var(--navy);color:#fff;overflow:clip}
                   </svg>
                 </div>
               </div>
-              <img class="shot" src="media/Интернет-магазин Лапушки.png" alt="Скриншот интернет-магазина игрушек «Лапушки»" loading="lazy" onerror="this.remove()">
+              <!-- Если положить рядом файл «Интернет-магазин Лапушки.png», он заменит превью -->
+              <img class="shot" src="Интернет-магазин Лапушки.png" alt="Скриншот интернет-магазина игрушек «Лапушки»" loading="lazy" onerror="this.remove()">
             </div>
           </div>
         </div>
         <div class="case-copy reveal" style="--d:.1s">
+          <span class="case-index" aria-hidden="true">05</span>
+          <p class="case-meta">Веб-дизайн · Анастасия Мишура</p>
           <h3>Интернет-магазин «Лапушки»</h3>
           <span class="badge case-type">Интернет-магазин · ручная работа</span>
           <p class="case-task">Задача: интерфейс, который с первых секунд транслирует дух ремесленной мастерской, — без перегруза, с интуитивной навигацией и акцентом на ценность ручного труда.</p>
@@ -1075,10 +1100,10 @@ footer{background:var(--navy);color:#fff;overflow:clip}
 <section class="sec dark texture" id="toolkit">
   <div class="container">
     <div class="sec-head reveal">
-      <div class="eyebrow"><span class="sec-num">03</span><span class="eyebrow-line"></span><span>навыки</span></div>
+      <div class="eyebrow"><span class="sec-num">03</span><span class="eyebrow-line"></span><span>Creative toolkit · инструменты</span></div>
       <div class="sec-title-row">
         <h2 class="sec-title">Инструменты</h2>
-        <p class="sec-serif">«чем я работаю и что это даёт вашему проекту»</p>
+        <p class="sec-serif">«чем я работаю — и что это даёт вам»</p>
       </div>
     </div>
     <div class="tools-grid">
@@ -1108,11 +1133,12 @@ footer{background:var(--navy);color:#fff;overflow:clip}
         <span class="tool-tag">поисковая база</span>
       </div>
       <div class="tool reveal" style="--tc:#E8A08A;--d:.3s">
-        <span class="tool-ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path d="M19 15l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/></svg></span>
-        <h3>ИИ и нейросети</h3><p>Использую для структурирования информации и мозгового штурма. Результат ИИ всегда анализирую и перерабатываю под задачи конкретного проекта, а не копирую готовые ответы.</p>
-        <span class="tool-tag">структура · идеи · анализ</span>
+        <span class="tool-ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C11 19 9 7 19 5"/><rect x="3" y="17" width="4" height="4"/><rect x="17" y="3" width="4" height="4"/></svg></span>
+        <h3>Векторные иконки</h3><p>Чистая графика, которая не «мылится» на ретине. В переносе макета 10 иконок в векторе — бесплатно.</p>
+        <span class="tool-tag">svg · чёткость</span>
       </div>
     </div>
+    <p class="toolkit-note reveal">Плюс бэкграунд маркетолога и аналитика: каждое дизайн-решение отвечает на вопрос <b>«зачем»</b>.</p>
   </div>
 </section>
 
@@ -1120,7 +1146,7 @@ footer{background:var(--navy);color:#fff;overflow:clip}
 <section class="sec" id="process" data-spy>
   <div class="container">
     <div class="sec-head reveal">
-      <div class="eyebrow"><span class="sec-num">04</span><span class="eyebrow-line"></span><span>Этапы</span></div>
+      <div class="eyebrow"><span class="sec-num">04</span><span class="eyebrow-line"></span><span>Process · как я работаю</span></div>
       <div class="sec-title-row">
         <h2 class="sec-title">Как я работаю</h2>
         <p class="sec-serif">«восемь этапов — и ни одного сюрприза»</p>
@@ -1155,9 +1181,9 @@ footer{background:var(--navy);color:#fff;overflow:clip}
 <section class="sec dark texture" id="packages" data-spy>
   <div class="container">
     <div class="sec-head reveal">
-      <div class="eyebrow"><span class="sec-num">05</span><span class="eyebrow-line"></span><span>прайс</span></div>
+      <div class="eyebrow"><span class="sec-num">05</span><span class="eyebrow-line"></span><span>Packages · прайс</span></div>
       <div class="sec-title-row">
-        <h2 class="sec-title">Услуги и цены</h2>
+        <h2 class="sec-title">Пакеты и цены</h2>
         <p class="sec-serif">«прозрачная смета — ещё до старта»</p>
       </div>
     </div>
@@ -1165,10 +1191,10 @@ footer{background:var(--navy);color:#fff;overflow:clip}
     <div class="packs">
       <!-- ПАКЕТ 1 -->
       <div class="pack reveal" style="--pac:#5B8FD9;--pacSoft:#E3EEF9">
-        <div class="pack-badge"><span class="badge">Пакет 01</span><span class="badge">Figma</span></div>
+        <div class="pack-badge"><span class="badge">Пакет 01 · Figma</span></div>
         <h3>Перенос в Figma</h3>
         <p class="pack-for">Когда есть готовый дизайн или живой сайт, а нужен аккуратный редактируемый макет в Figma.</p>
-        <div class="pack-price"><b>от 500 ₽</b><span>расчёт поблочно · срок — от 2 дней</span></div>
+        <div class="pack-price"><b>500 ₽</b><span>за блок · срок — от 2 дней</span></div>
         <ul class="pack-list">
           <li><b>1 круг правок</b> включён</li>
           <li><b>10 иконок в векторе</b> — бесплатно</li>
@@ -1176,33 +1202,39 @@ footer{background:var(--navy);color:#fff;overflow:clip}
           <li>Шапка + подвал = 1 блок</li>
         </ul>
         <p class="pack-note">Исходники, которые не стыдно передать разработчику.</p>
+        <button class="btn btn-primary pack-cta" data-service="transfer">Рассчитать перенос
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h14M13 6l6 6-6 6"/></svg></button>
       </div>
       <!-- ПАКЕТ 2 -->
       <div class="pack reveal" style="--pac:#F0B429;--pacSoft:#FCF0D2;--d:.08s">
-        <div class="pack-badge"><span class="badge">Пакет 02</span><span class="badge">Figma</span><span class="pack-hot">3 формата</span></div>
+        <div class="pack-badge"><span class="badge">Пакет 02 · Дизайн</span><span class="pack-hot">3 формата</span></div>
         <h3>Дизайн в Figma</h3>
         <p class="pack-for">Когда нужен продуманный дизайн без вёрстки — для своего разработчика или будущей сборки.</p>
         <div class="pack-price"><b>от 1 000 ₽</b><span>зависит от формата · дизайн стартует с десктопа</span></div>
         <ul class="pack-list">
-          <li><b>Лендинг — от 3 600 ₽</b><small>1 200 ₽/блок · от 3-х блоков · от 2 дней · 3 круга правок</small></li>
-          <li><b>Редизайн — от 1 000 ₽</b><small>расчёт поблочно · от 2 дней · 2 круга правок</small></li>
-          <li><b>Многостраничник — от 4 800 ₽</b><small>1 200 ₽/блок · от 4 блоков · от 3 дней · 3 круга правок</small></li>
+          <li><b>Лендинг — от 3 600 ₽</b><small>минимум 3 блока × 1 200 ₽ · от 2 дней · 3 круга правок</small></li>
+          <li><b>Редизайн — от 1 000 ₽</b><small>1 000 ₽/блок, минимум 1 блок · от 2 дней · 2 круга правок</small></li>
+          <li><b>Многостраничник — от 4 800 ₽</b><small>минимум 4 блока × 1 200 ₽ · от 3 дней · 3 круга правок</small></li>
         </ul>
-        <p class="pack-note">Повторные блоки оплачиваются один раз.</p>
+        <p class="pack-note">Повторные блоки не оплачиваются дважды.</p>
+        <button class="btn btn-primary pack-cta" data-service="landing">Рассчитать дизайн
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h14M13 6l6 6-6 6"/></svg></button>
       </div>
       <!-- ПАКЕТ 3 -->
       <div class="pack reveal" style="--pac:#3E9B4F;--pacSoft:#E2F0E2;--d:.16s">
-        <div class="pack-badge"><span class="badge">Пакет 03</span><span class="badge">Figma+Tilda</span><span class="pack-hot">дизайн + запуск</span></div>
+        <div class="pack-badge"><span class="badge">Пакет 03 · Tilda</span><span class="pack-hot">дизайн + запуск</span></div>
         <h3>Сайт под ключ</h3>
         <p class="pack-for">Когда нужен результат целиком: дизайн, вёрстка на Tilda, настройка и запуск — из одних рук.</p>
-        <div class="pack-price"><b>от 5 700 ₽</b><span>от 3-х блоков + техническая настройка</span></div>
+        <div class="pack-price"><b>от 5 700 ₽</b><span>минимум 3 блока + техническая настройка</span></div>
         <ul class="pack-list">
-          <li><b>1 500 ₽ за блок</b> — дизайн + вёрстка<small>срок — от 4 дней · 1 круг правок</small></li>
+          <li><b>1 500 ₽ за блок</b> — дизайн + вёрстка<small>срок — от 4 дней · 1 круг правок в конце</small></li>
           <li><b>Адаптивы включены</b><small>десктоп, планшет и телефон</small></li>
-          <li><b>Техническая настройка — 1 200 ₽</b><small>включена в стоимость</small></li>
+          <li><b>Техническая настройка — 1 200 ₽</b><small>входит в минимальную сумму</small></li>
           <li><b>Базовое SEO — +2 000 ₽</b> по запросу<small>H1–H3, alt-тексты, заголовки и описания страниц, бейдж для соцсетей, фавикон</small></li>
         </ul>
         <p class="pack-note">Получаете готовый сайт, исходники, пароли и инструкции.</p>
+        <button class="btn btn-amber pack-cta" data-service="turnkey">Рассчитать под ключ
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h14M13 6l6 6-6 6"/></svg></button>
       </div>
     </div>
 
@@ -1222,6 +1254,88 @@ footer{background:var(--navy);color:#fff;overflow:clip}
       </div>
     </div>
 
+    <!-- КАЛЬКУЛЯТОР -->
+    <div class="calc reveal" id="calculator">
+      <div class="calc-head">
+        <h3>Калькулятор сметы</h3>
+        <p>Соберите свой заказ — расчёт обновляется сразу, по тем же правилам, что выше. Никаких скрытых доплат.</p>
+      </div>
+      <div class="calc-grid">
+        <div class="calc-controls">
+          <div class="ctrl">
+            <div><span class="ctrl-label">Услуга</span><span class="ctrl-hint">выберите пакет — минимумы и правила подставятся сами</span></div>
+            <select class="svc-select" id="svcSelect" aria-label="Выбор услуги">
+              <option value="transfer">Перенос в Figma</option>
+              <option value="landing" selected>Дизайн · лендинг</option>
+              <option value="redesign">Дизайн · редизайн</option>
+              <option value="multi">Дизайн · многостраничник</option>
+              <option value="turnkey">Сайт под ключ · Tilda</option>
+            </select>
+          </div>
+          <div class="ctrl">
+            <div><span class="ctrl-label">Уникальные блоки</span><span class="ctrl-hint" id="hintBlocks">1 200 ₽/блок · минимум 3 · шапка + подвал = 1 блок</span></div>
+            <div class="stepper" data-key="blocks">
+              <button class="st-btn" data-d="-1" aria-label="Уменьшить количество блоков">−</button>
+              <span class="st-val" id="valBlocks">3</span>
+              <button class="st-btn" data-d="1" aria-label="Увеличить количество блоков">+</button>
+            </div>
+          </div>
+          <div class="ctrl" id="ctrlRes">
+            <div><span class="ctrl-label">Адаптивы · доп. разрешения</span><span class="ctrl-hint" id="hintRes">600 ₽/блок за одно разрешение на ваш выбор</span></div>
+            <div class="stepper" data-key="res">
+              <button class="st-btn" data-d="-1" aria-label="Уменьшить количество разрешений">−</button>
+              <span class="st-val" id="valRes">0</span>
+              <button class="st-btn" data-d="1" aria-label="Увеличить количество разрешений">+</button>
+            </div>
+          </div>
+          <div class="ctrl">
+            <div><span class="ctrl-label">Техстраницы · 404, попапы</span><span class="ctrl-hint">500 ₽/шт · по желанию</span></div>
+            <div class="stepper" data-key="tech">
+              <button class="st-btn" data-d="-1" aria-label="Уменьшить количество техстраниц">−</button>
+              <span class="st-val" id="valTech">0</span>
+              <button class="st-btn" data-d="1" aria-label="Увеличить количество техстраниц">+</button>
+            </div>
+          </div>
+          <div class="ctrl">
+            <div><span class="ctrl-label">Дополнительные круги правок</span><span class="ctrl-hint" id="hintRounds">включено 3 круга · далее 2 000 ₽/круг</span></div>
+            <div class="stepper" data-key="extra">
+              <button class="st-btn" data-d="-1" aria-label="Уменьшить количество кругов правок">−</button>
+              <span class="st-val" id="valExtra">0</span>
+              <button class="st-btn" data-d="1" aria-label="Увеличить количество кругов правок">+</button>
+            </div>
+          </div>
+          <div class="ctrl" id="ctrlIcons">
+            <div><span class="ctrl-label">Иконки сверх бесплатных</span><span class="ctrl-hint" id="hintIcons">10 иконок в векторе — бесплатно · далее 100 ₽/шт</span></div>
+            <div class="stepper" data-key="icons">
+              <button class="st-btn" data-d="-1" aria-label="Уменьшить количество иконок">−</button>
+              <span class="st-val" id="valIcons">0</span>
+              <button class="st-btn" data-d="1" aria-label="Увеличить количество иконок">+</button>
+            </div>
+          </div>
+          <div class="ctrl" id="ctrlSeo">
+            <div><span class="ctrl-label">Базовое SEO</span><span class="ctrl-hint">H1–H3, alt-тексты, заголовки и описания, бейдж для соцсетей, фавикон</span></div>
+            <label class="tg-wrap"><input type="checkbox" id="seoToggle" aria-label="Добавить базовое SEO"><span class="tg"></span><span class="tg-price">+2 000 ₽</span></label>
+          </div>
+        </div>
+        <aside class="calc-summary" aria-live="polite">
+          <p class="cs-title">Предварительная смета</p>
+          <p class="cs-svc" id="csSvc">Дизайн лендинга в Figma</p>
+          <div class="cs-lines" id="calcLines"></div>
+          <div class="cs-total"><span>Итого</span><b id="calcTotal">от 3 600 ₽</b></div>
+          <div class="cs-chips">
+            <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><span id="calcDays">от 2 дней</span></span>
+            <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span id="calcRounds">3 круга правок включено</span></span>
+          </div>
+          <div class="cs-actions">
+            <button class="btn btn-primary" id="copyEstimate">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 012-2h10"/></svg>
+              Скопировать смету</button>
+            <button class="btn btn-reset" id="resetCalc">Сбросить</button>
+          </div>
+          <p class="cs-note">Это предварительный расчёт. Точную стоимость и срок зафиксируем после обсуждения задачи — все правила прозрачны и указаны выше.</p>
+        </aside>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1229,31 +1343,51 @@ footer{background:var(--navy);color:#fff;overflow:clip}
 <section class="sec" id="contacts" data-spy>
   <div class="container">
     <div class="sec-head reveal">
-      <div class="eyebrow"><span class="sec-num">06</span><span class="eyebrow-line"></span><span>контакты</span></div>
+      <div class="eyebrow"><span class="sec-num">06</span><span class="eyebrow-line"></span><span>Contact · связь</span></div>
       <div class="sec-title-row">
         <h2 class="sec-title">Обсудим проект?</h2>
+        <p class="sec-serif">«на связи — от первого сообщения до запуска»</p>
       </div>
     </div>
+    <!-- ЗАГЛУШКИ КОНТАКТОВ: замените @username, hello@example.com и +7 900 000-00-00
+         на реальные значения (в href и в data-copy тоже) -->
     <div class="contact-grid">
-      <a class="contact-card reveal" href="https://max.ru/u/f9LHodD0cOJF8k0xDE3sq0G2yYjzhk8GSn_hCYpySbrs9z8RSuSovxPmVow" target="_blank" rel="noopener">
-        <span class="cc-ic cc-mono">MAX</span>
-        <p class="cc-value">max.ru/u/f9LHodD0cOJF…</p>
-      </a>
-      <a class="contact-card reveal" style="--d:.08s" href="https://vk.ru/stasya_mish" target="_blank" rel="noopener">
-        <span class="cc-ic cc-mono">VK</span>
-        <p class="cc-value">vk.ru/stasya_mish</p>
-      </a>
-      <a class="contact-card reveal" style="--d:.16s" href="mailto:asya_mish@mail.ru">
-        <span class="cc-ic cc-mono">@</span>
-        <p class="cc-value">asya_mish@mail.ru</p>
-      </a>
-      <a class="contact-card reveal" style="--d:.24s" href="https://www.behance.net/mishyra" target="_blank" rel="noopener">
-        <span class="cc-ic cc-mono">Bē</span>
-        <p class="cc-value">behance.net/mishyra</p>
-      </a>
+      <div class="contact-card reveal">
+        <span class="cc-ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4L3 11l6 2.2L11.2 20l3-4.2 4.8 3.4z"/><path d="M9 13.2L21 4"/></svg></span>
+        <p class="cc-label">Telegram</p>
+        <p class="cc-value">@username</p>
+        <div class="cc-actions">
+          <a class="cc-link" href="https://t.me/username" target="_blank" rel="noopener">Написать <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h14M13 6l6 6-6 6"/></svg></a>
+          <button class="copy-btn" data-copy="@username" aria-label="Скопировать ник в Telegram"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 012-2h10"/></svg></button>
+        </div>
+      </div>
+      <div class="contact-card reveal" style="--d:.08s">
+        <span class="cc-ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+        <p class="cc-label">Email</p>
+        <p class="cc-value">hello@example.com</p>
+        <div class="cc-actions">
+          <a class="cc-link" href="mailto:hello@example.com">Написать <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h14M13 6l6 6-6 6"/></svg></a>
+          <button class="copy-btn" data-copy="hello@example.com" aria-label="Скопировать email"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 012-2h10"/></svg></button>
+        </div>
+      </div>
+      <div class="contact-card reveal" style="--d:.16s">
+        <span class="cc-ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 10.8c1.5 3 3.6 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1.1z"/></svg></span>
+        <p class="cc-label">Телефон</p>
+        <p class="cc-value">+7 900 000-00-00</p>
+        <div class="cc-actions">
+          <a class="cc-link" href="tel:+79000000000">Позвонить <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h14M13 6l6 6-6 6"/></svg></a>
+          <button class="copy-btn" data-copy="+7 900 000-00-00" aria-label="Скопировать телефон"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 012-2h10"/></svg></button>
+        </div>
+      </div>
     </div>
     <div class="first-msg reveal">
-      <p class="fm-solo">«Остаюсь на связи — от первого сообщения до запуска»</p>
+      <div class="fm-head"><h3>Что написать в первом сообщении</h3><span>чтобы стартовать быстрее</span></div>
+      <div class="fm-grid">
+        <div class="fm-item"><i>1</i><div><b>Задача и цель</b><p>Какой сайт нужен и что он должен делать: бронирования, продажи, каталог, имидж.</p></div></div>
+        <div class="fm-item"><i>2</i><div><b>Примеры, которые нравятся</b><p>Пара ссылок на сайты «как хочу» и «как не хочу» — этого достаточно для ориентира.</p></div></div>
+        <div class="fm-item"><i>3</i><div><b>Сроки и бюджет</b><p>Когда нужен запуск и на какой ориентир рассчитываете — подберу подходящий пакет.</p></div></div>
+      </div>
+      <p class="fm-promise"><i class="dot"></i>Остаюсь на связи и держу в курсе выполнения работы на каждом этапе — не исчезаю.</p>
     </div>
   </div>
 </section>
@@ -1264,26 +1398,26 @@ footer{background:var(--navy);color:#fff;overflow:clip}
   <div class="container">
     <div class="foot-grid">
       <div class="foot-brand">
-        <span class="brand-mark brand-photo"><img src="media/Мой аватар 600_600.jpg" alt="Анастасия Мишура"></span>
+        <span class="brand-mark">ам</span>
         <div><b>Анастасия Мишура</b><p>Веб-дизайн и сайты на Tilda: лендинги, интернет-магазины, многостраничники. Дизайн с мышлением маркетолога.</p>
-        <span class="badge foot-badge"><i class="dot"></i>открыта к новым проектам</span></div>
+        <span class="badge foot-badge"><i class="dot"></i>Самозанятость</span></div>
       </div>
       <div class="foot-col">
         <h4>Разделы</h4>
-        <a href="#about">Обо мне</a><a href="#cases">Кейсы</a><a href="#process">Процесс</a><a href="#packages">Услуги и цены</a><a href="#contacts">Контакты</a>
+        <a href="#about">Обо мне</a><a href="#cases">Кейсы</a><a href="#process">Процесс</a><a href="#packages">Пакеты и цены</a><a href="#contacts">Контакты</a>
       </div>
       <div class="foot-col">
-        <h4>Контакты</h4>
-        <a href="https://max.ru/u/f9LHodD0cOJF8k0xDE3sq0G2yYjzhk8GSn_hCYpySbrs9z8RSuSovxPmVow" target="_blank" rel="noopener">max.ru/u/f9LHodD0cOJF…</a>
-        <a href="https://vk.ru/stasya_mish" target="_blank" rel="noopener">vk.ru/stasya_mish</a>
-        <a href="mailto:asya_mish@mail.ru">asya_mish@mail.ru</a>
-        <a href="https://www.behance.net/mishyra" target="_blank" rel="noopener">behance.net/mishyra</a>
+        <h4>Связь</h4>
+        <!-- ЗАГЛУШКИ: замените на реальные контакты -->
+        <p>Telegram · @username</p>
+        <p>hello@example.com</p>
+        <p>+7 900 000-00-00</p>
       </div>
     </div>
     <div class="foot-bottom">
       <span>© <span id="year">2026</span> Анастасия Мишура · Веб-дизайн</span>
       <button class="foot-print" id="printBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="7"/></svg>Сохранить в PDF</button>
-      <span class="foot-ser">дизайн под вашу задачу, а не шаблон</span>
+      <span class="foot-ser">сделано вручную — от прототипа до пикселя</span>
     </div>
     <div class="foot-word" aria-hidden="true">Мишура</div>
   </div>
@@ -1425,6 +1559,127 @@ $$('.copy-btn').forEach(function(b){
     );
   });
 });
+
+/* ---------- калькулятор сметы ---------- */
+var SVC={
+  transfer:{label:'Перенос готового дизайна в Figma',short:'Перенос в Figma',rate:500,min:1,max:40,days:2,rounds:1,adapt:'none',icons:true,seo:false,tech:0},
+  landing:{label:'Дизайн лендинга в Figma',short:'Дизайн · лендинг',rate:1200,min:3,max:30,days:2,rounds:3,adapt:'paid',icons:false,seo:false,tech:0},
+  redesign:{label:'Редизайн сайта в Figma',short:'Дизайн · редизайн',rate:1000,min:1,max:30,days:2,rounds:2,adapt:'paid',icons:false,seo:false,tech:0},
+  multi:{label:'Дизайн многостраничника в Figma',short:'Дизайн · многостраничник',rate:1200,min:4,max:40,days:3,rounds:3,adapt:'paid',icons:false,seo:false,tech:0},
+  turnkey:{label:'Сайт под ключ — дизайн + Tilda',short:'Сайт под ключ · Tilda',rate:1500,min:3,max:30,days:4,rounds:1,adapt:'included',icons:false,seo:true,tech:1200}
+};
+var state={svc:'landing',blocks:3,res:0,tech:0,extra:0,icons:0,seo:false};
+var LIMITS={res:2,tech:10,extra:5,icons:60};
+var svcSelect=$('#svcSelect'),seoToggle=$('#seoToggle');
+var hintBlocks=$('#hintBlocks'),hintRes=$('#hintRes'),hintRounds=$('#hintRounds');
+var ctrlRes=$('#ctrlRes'),ctrlIcons=$('#ctrlIcons'),ctrlSeo=$('#ctrlSeo');
+var calcLines=$('#calcLines'),calcTotal=$('#calcTotal'),csSvc=$('#csSvc');
+var calcDays=$('#calcDays'),calcRounds=$('#calcRounds');
+var vals={blocks:$('#valBlocks'),res:$('#valRes'),tech:$('#valTech'),extra:$('#valExtra'),icons:$('#valIcons')};
+var lastCopy='';var shownTotal=0,tweenId=0;
+
+function minOf(key){return key==='blocks'?SVC[state.svc].min:0}
+function maxOf(key){return key==='blocks'?SVC[state.svc].max:LIMITS[key]}
+function setTotal(v){
+  cancelAnimationFrame(tweenId);
+  var from=shownTotal,to=v;
+  if(reduced||from===to){shownTotal=to;calcTotal.textContent='от '+fmt(to)+' ₽';return}
+  var t0=performance.now(),dur=380;
+  var step=function(t){
+    var p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);
+    shownTotal=Math.round(from+(to-from)*e);
+    calcTotal.textContent='от '+fmt(shownTotal)+' ₽';
+    if(p<1)tweenId=requestAnimationFrame(step);
+  };
+  tweenId=requestAnimationFrame(step);
+}
+function render(){
+  var c=SVC[state.svc];
+  /* значения и границы степперов */
+  Object.keys(vals).forEach(function(k){vals[k].textContent=state[k]});
+  $$('.stepper').forEach(function(st){
+    var key=st.getAttribute('data-key');
+    var off=(key==='res'&&c.adapt!=='paid')||(key==='icons'&&!c.icons);
+    $$('.st-btn',st).forEach(function(b){
+      var d=+b.getAttribute('data-d');
+      b.disabled=off||(d<0?state[key]<=minOf(key):state[key]>=maxOf(key));
+    });
+  });
+  /* подсказки */
+  hintBlocks.textContent=fmt(c.rate)+' ₽/блок · минимум '+c.min+' '+plural(c.min,'блок','блока','блоков')+' · шапка + подвал = 1 блок'+(state.svc==='multi'?' · повторные блоки бесплатно':'');
+  hintRounds.textContent='включено '+c.rounds+' '+plural(c.rounds,'круг','круга','кругов')+' · далее 2 000 ₽/круг';
+  if(c.adapt==='included'){hintRes.textContent='уже включено: десктоп + планшет + телефон ✓'}
+  else if(c.adapt==='none'){hintRes.textContent='для переноса макета не предусмотрено'}
+  else{hintRes.textContent='600 ₽/блок за одно разрешение на ваш выбор'}
+  ctrlRes.classList.toggle('off',c.adapt!=='paid');
+  ctrlIcons.classList.toggle('off',!c.icons);
+  ctrlSeo.classList.toggle('off',!c.seo);
+  seoToggle.disabled=!c.seo;
+  /* строки сметы */
+  var lines=[];var total=0;
+  var base=state.blocks*c.rate;total+=base;
+  lines.push({n:(c.adapt==='included'?'Блоки · дизайн + вёрстка':'Блоки макета'),e:state.blocks+' × '+fmt(c.rate)+' ₽',s:base});
+  if(c.tech){total+=c.tech;lines.push({n:'Техническая настройка',e:'входит в стоимость «от 5 700 ₽»',s:c.tech})}
+  if(c.adapt==='paid'&&state.res>0){var a=state.blocks*state.res*600;total+=a;lines.push({n:'Адаптивы · '+state.res+' '+plural(state.res,'разрешение','разрешения','разрешений'),e:state.blocks+' бл. × '+state.res+' × 600 ₽',s:a})}
+  if(state.tech>0){var t=state.tech*500;total+=t;lines.push({n:'Техстраницы · 404, попапы',e:state.tech+' × 500 ₽',s:t})}
+  if(state.extra>0){var r=state.extra*2000;total+=r;lines.push({n:'Доп. круги правок',e:state.extra+' × 2 000 ₽',s:r})}
+  if(c.icons&&state.icons>0){var ic=state.icons*100;total+=ic;lines.push({n:'Иконки сверх 10 бесплатных',e:state.icons+' × 100 ₽',s:ic})}
+  if(c.seo&&state.seo){total+=2000;lines.push({n:'Базовое SEO',e:'H1–H3, alt, meta, бейдж, фавикон',s:2000})}
+  calcLines.innerHTML=lines.map(function(l){
+    return '<div class="cl-line"><span class="cl-name">'+l.n+'<em>'+l.e+'</em></span><span class="cl-dots"></span><span class="cl-sum">'+fmt(l.s)+' ₽</span></div>';
+  }).join('');
+  csSvc.textContent=c.label;
+  setTotal(total);
+  calcDays.textContent='от '+c.days+' '+plural(c.days,'дня','дней','дней');
+  calcRounds.textContent=c.rounds+' '+plural(c.rounds,'круг','круга','кругов')+' правок включено';
+  lastCopy='Предварительная смета · Анастасия Мишура (веб-дизайн)\n'
+    +'Услуга: '+c.label+'\n'
+    +lines.map(function(l){return '— '+l.n+' ('+l.e+'): '+fmt(l.s)+' ₽'}).join('\n')
+    +'\nИтого: от '+fmt(total)+' ₽\n'
+    +'Срок: от '+c.days+' '+plural(c.days,'дня','дней','дней')+' · включено кругов правок: '+c.rounds+'\n'
+    +'Контакт: @username';
+}
+$$('.stepper').forEach(function(st){
+  st.addEventListener('click',function(e){
+    var b=e.target.closest('.st-btn');if(!b||b.disabled)return;
+    var key=st.getAttribute('data-key'),d=+b.getAttribute('data-d');
+    state[key]=Math.max(minOf(key),Math.min(maxOf(key),state[key]+d));
+    render();
+  });
+});
+function applyService(key){
+  state.svc=key;
+  var c=SVC[key];
+  state.blocks=Math.max(c.min,Math.min(c.max,state.blocks));
+  if(c.adapt!=='paid')state.res=0;
+  if(!c.icons)state.icons=0;
+  if(!c.seo){state.seo=false;seoToggle.checked=false}
+  render();
+}
+svcSelect.addEventListener('change',function(){applyService(svcSelect.value)});
+seoToggle.addEventListener('change',function(){state.seo=seoToggle.checked;render()});
+$('#resetCalc').addEventListener('click',function(){
+  state={svc:'landing',blocks:3,res:0,tech:0,extra:0,icons:0,seo:false};
+  svcSelect.value='landing';seoToggle.checked=false;
+  render();showToast('Смета сброшена к базовой');
+});
+$('#copyEstimate').addEventListener('click',function(){
+  copyText(lastCopy).then(
+    function(){showToast('Смета скопирована — пришлите её мне в Telegram')},
+    function(){showToast('Не удалось скопировать — попробуйте ещё раз',true)}
+  );
+});
+/* кнопки пакетов → калькулятор */
+var calcBox=$('#calculator');
+$$('.pack-cta').forEach(function(b){
+  b.addEventListener('click',function(){
+    var key=b.getAttribute('data-service');
+    svcSelect.value=key;applyService(key);
+    calcBox.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'});
+    calcBox.classList.remove('pulse');void calcBox.offsetWidth;calcBox.classList.add('pulse');
+  });
+});
+render();
 
 /* ---------- прочее ---------- */
 $('#printBtn').addEventListener('click',function(){window.print()});
