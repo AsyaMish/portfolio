@@ -176,7 +176,7 @@ body::after{
   font-size:clamp(21px,2.8vw,34px);line-height:1.3;margin-top:10px;transform:rotate(-1.2deg);transform-origin:left;
 }
 .hero-lead{max-width:560px;margin-top:24px;font-size:clamp(15px,1.4vw,17px);color:var(--mut)}
-.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:48px}
 .hero-facts{display:flex;margin-top:44px;border-top:1px solid var(--line);max-width:600px}
 .hf{flex:1;padding:18px 18px 0 0}
 .hf + .hf{padding-left:18px;border-left:1px solid var(--line)}
@@ -198,16 +198,8 @@ body::after{
 .arch-ph figcaption{position:relative;padding-bottom:26px;text-align:center;color:rgba(255,255,255,.85)}
 .arch-ph figcaption i{display:block;font-family:var(--serif);font-style:italic;font-size:17px}
 .arch-ph figcaption small{display:block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-top:5px}
-.orbit{
-  position:absolute;left:-40px;bottom:-24px;width:124px;height:124px;z-index:4;
-  background:var(--paper);border:1px solid var(--line);border-radius:50%;
-  display:grid;place-items:center;box-shadow:0 14px 30px -16px rgba(11,27,54,.4);
-}
-.orbit svg.ring{position:absolute;inset:6px;animation:spin 22s linear infinite}
-.orbit .orbit-core{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-family:var(--serif);font-size:23px;color:var(--navy)}
-@keyframes spin{to{transform:rotate(360deg)}}
 .name-card{
-  position:absolute;right:-16px;bottom:60px;z-index:4;background:var(--navy);color:#fff;
+  position:absolute;right:-34px;bottom:-10px;z-index:4;background:var(--navy);color:#fff;
   padding:14px 18px;border-radius:8px;box-shadow:var(--shadow);min-width:196px;
 }
 .name-card b{display:block;font-size:15px;font-weight:600}
@@ -582,15 +574,14 @@ footer{background:var(--navy);color:#fff;overflow:clip}
   .ctrl{flex-wrap:wrap}
   .svc-select{width:100%}
   .cs-actions{flex-direction:column}
-  .orbit{left:-14px;bottom:-18px;width:104px;height:104px}
-  .name-card{right:-6px;bottom:44px;min-width:170px;padding:12px 14px}
+  .name-card{right:-6px;bottom:-16px;min-width:170px;padding:12px 14px}
   .foot-grid{grid-template-columns:1fr}
   .browser-note{display:none}
   .fab{right:14px;bottom:14px}
 }
 /* ---------- печать / PDF ---------- */
 @media print{
-  .nav,.menu-panel,.marquee,.fab,.toast,.hero-bg,.scroll-hint,.orbit,.burger,body::after{display:none!important}
+  .nav,.menu-panel,.marquee,.fab,.toast,.hero-bg,.scroll-hint,.burger,body::after{display:none!important}
   body{background:#fff}
   .hero{min-height:0;padding-top:24px}
   .sec{padding-block:36px}
@@ -672,15 +663,6 @@ footer{background:var(--navy);color:#fff;overflow:clip}
         <figure class="arch">
           <img src="media/Мой аватар 600_600.jpg" alt="Анастасия Мишура — веб-дизайнер">
         </figure>
-        <div class="orbit" aria-hidden="true">
-          <svg class="ring" viewBox="0 0 120 120">
-            <defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
-            <text font-size="10.5" letter-spacing="2.6" fill="#0B1B36" font-family="Inter,sans-serif" font-weight="600">
-              <textPath href="#circ">ВЕБ-ДИЗАЙН • FIGMA • TILDA • ИИ •</textPath>
-            </text>
-          </svg>
-          <span class="orbit-core">АМ</span>
-        </div>
         <div class="name-card">
           <b>Анастасия Мишура</b>
           <span>веб-дизайнер · маркетолог</span>
