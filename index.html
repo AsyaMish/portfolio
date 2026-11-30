@@ -539,29 +539,29 @@ footer{background:var(--navy);color:#fff;overflow:clip}
    ============================================================ */
 @media (max-width:1120px){
   .hero-visual{margin-left:0}
-  .contact-grid{grid-template-columns:repeat(2,1fr)}
-  .packs{grid-template-columns:1fr;max-width:640px;margin-inline:auto}
+  .contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .packs{grid-template-columns:minmax(0,1fr);max-width:640px;margin-inline:auto}
   .pack-for{min-height:0}
-  .tools-grid{grid-template-columns:1fr 1fr}
-  .rules-grid{grid-template-columns:1fr 1fr}
+  .tools-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .rules-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 }
 @media (max-width:960px){
   .nav-links,.nav-cta{display:none}
   .burger{display:grid}
   .hero{padding-bottom:60px}
-  .hero-grid{grid-template-columns:1fr}
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
   .hero-visual{justify-self:center;margin-top:34px;top:0}
   .hero-title{white-space:normal}
   .scroll-hint{display:none}
-  .about-grid,.process-grid,.calc-grid{grid-template-columns:1fr}
+  .about-grid,.process-grid,.calc-grid{grid-template-columns:minmax(0,1fr)}
   .about-sticky,.process-sticky,.calc-summary{position:static}
-  .case-grid{grid-template-columns:1fr}
+  .case-grid{grid-template-columns:minmax(0,1fr)}
   .case.rev .case-visual{order:1}
   .case.rev .case-copy{order:2}
   .case-index{top:-52px}
-  .contact-grid{grid-template-columns:1fr}
-  .fm-grid{grid-template-columns:1fr}
-  .foot-grid{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:minmax(0,1fr)}
+  .fm-grid{grid-template-columns:minmax(0,1fr)}
+  .foot-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 }
 @media (max-width:640px){
   .sec-title-row{flex-direction:column;align-items:flex-start;gap:10px}
@@ -741,7 +741,7 @@ footer{background:var(--navy);color:#fff;overflow:clip}
         <div class="case-visual reveal">
           <div class="browser">
             <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-tab">Гостевой дом «Виктория»&nbsp;— лендинг</span><span class="browser-note">превью макета</span></div>
-            <div class="mock-viewport" style="aspect-ratio:2.5/1">
+            <div class="mock-viewport">
               <div class="mock-stage mk-vic" aria-hidden="true">
                 <div class="v-sky"></div><div class="v-hotel"></div><div class="v-pool"></div>
                 <span class="v-lounge" style="left:56px"></span><span class="v-lounge" style="left:140px"></span><span class="v-lounge" style="left:224px"></span>
