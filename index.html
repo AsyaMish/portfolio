@@ -388,8 +388,7 @@ body::after{
   radial-gradient(ellipse 640px 420px at 92% 112%,rgba(14,124,134,.26),transparent 65%),
   var(--navy)}
 .tools-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.tool{background:rgba(255,255,255,.045);border:1px solid var(--lineD);padding:26px;display:flex;flex-direction:column;transition:transform .35s,border-color .35s,background .35s}
-.tool:hover{transform:translateY(-5px);border-color:var(--tc);background:rgba(255,255,255,.07)}
+.tool{background:rgba(255,255,255,.045);border:1px solid var(--lineD);padding:26px;display:flex;flex-direction:column}
 .tool-ic{width:46px;height:46px;border-radius:8px;display:grid;place-items:center;background:rgba(255,255,255,.07);border:1px solid var(--lineD);margin-bottom:18px}
 .tool-ic svg{width:23px;height:23px;stroke:var(--tc)}
 .tool h3{font-size:17px;font-weight:600;color:#fff}
@@ -469,8 +468,10 @@ body::after{
 .contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .contact-card{display:block;background:#fff;border:1px solid var(--line);padding:26px;transition:transform .35s,box-shadow .35s,border-color .35s}
 .contact-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--sky)}
-.cc-ic{width:46px;height:46px;border-radius:8px;background:var(--mist);display:grid;place-items:center;margin-bottom:18px}
+.cc-ic{width:46px;height:46px;border-radius:13px;background:var(--mist);display:grid;place-items:center;margin-bottom:18px}
 .cc-ic svg{width:22px;height:22px;stroke:var(--navy)}
+.cc-ic.vk{background:#0077FF}.cc-ic.be{background:#1769FF}.cc-ic.max{background:linear-gradient(45deg,#12B4F7,#364EF4 45%,#9B19FB)}
+.cc-ic.vk svg,.cc-ic.be svg,.cc-ic.max svg{stroke:none}
 .cc-label{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
 .cc-value{font-size:18px;font-weight:600;color:var(--navy);margin-top:6px;word-break:break-word}
 .cc-actions{display:flex;align-items:center;justify-content:space-between;margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
@@ -1165,12 +1166,12 @@ footer{background:var(--navy);color:#fff;overflow:clip}
       </div>
     </div>
     <div class="contact-grid">
-      <a class="contact-card reveal" href="https://max.ru/u/f9LHodD0cOJF8k0xDE3sq0G2yYjzhk8GSn_hCYpySbrs9z8RSuSovxPmVow" target="_blank" rel="noopener" aria-label="MAX">
-        <span class="cc-ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 01-8 8H4l2-3a8 8 0 1115-5z"/><path d="M9 11h6M9 14h3"/></svg></span>
-        <p class="cc-value">max.ru/u/f9LHodD0&hellip;</p>
+      <a class="contact-card reveal" href="https://clck.ru/3XLxmA" target="_blank" rel="noopener" aria-label="MAX">
+        <span class="cc-ic max"><svg viewBox="66.15 66.8 40 40" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="#fff" fill-rule="evenodd" d="M86.4 102.8c-3.4 0-5-.5-7.6-2.4-1.7 2.2-7.1 3.9-7.3 1q-.1-3.2-1-6.1A33 33 0 0 1 69 86a17 17 0 0 1 17.3-17c9.3 0 16.7 7.7 16.7 17s-7.6 16.8-16.6 16.8m.1-25.4c-4.6-.2-8.1 3-8.9 7.9-.6 4 .5 9 1.5 9.3.5.1 1.6-.8 2.4-1.6q1.8 1.3 4.1 1.5c4.7.3 8.8-3.4 9-8a8.7 8.7 0 0 0-8.1-9"/></svg></span>
+        <p class="cc-value">clck.ru/3XLxmA</p>
       </a>
       <a class="contact-card reveal" style="--d:.08s" href="https://vk.ru/stasya_mish" target="_blank" rel="noopener" aria-label="ВКонтакте">
-        <span class="cc-ic"><svg viewBox="0 0 24 24" fill="#10203E"><path stroke="none" d="m9.489.004.729-.003h3.564l.73.003.914.01.433.007.418.011.403.014.388.016.374.021.36.025.345.03.333.033c1.74.196 2.933.616 3.833 1.516.9.9 1.32 2.092 1.516 3.833l.034.333.029.346.025.36.02.373.025.588.012.41.013.644.009.915.004.98-.001 3.313-.003.73-.01.914-.007.433-.011.418-.014.403-.016.388-.021.374-.025.36-.03.345-.033.333c-.196 1.74-.616 2.933-1.516 3.833-.9.9-2.092 1.32-3.833 1.516l-.333.034-.346.029-.36.025-.373.02-.588.025-.41.012-.644.013-.915.009-.98.004-3.313-.001-.73-.003-.914-.01-.433-.007-.418-.011-.403-.014-.388-.016-.374-.021-.36-.025-.345-.03-.333-.033c-1.74-.196-2.933-.616-3.833-1.516-.9-.9-1.32-2.092-1.516-3.833l-.034-.333-.029-.346-.025-.36-.02-.373-.025-.588-.012-.41-.013-.644-.009-.915-.004-.98.001-3.313.003-.73.01-.914.007-.433.011-.418.014-.403.016-.388.021-.374.025-.36.03-.345.033-.333c.196-1.74.616-2.933 1.516-3.833.9-.9 2.092-1.32 3.833-1.516l.333-.034.346-.029.36-.025.373-.02.588-.025.41-.012.644-.013.915-.009zm-1.068 6.482v7.315c.034.51.442.917.952.952h7.315c.51-.035.918-.442.952-.952V6.486a.96.96 0 00-.952-.952h-7.315c-.51.035-.918.442-.952.952zm.952.048h7.315l.048.048v7.219l-.048.048h-7.315l-.048-.048V6.582zm1.24 1.24v5.04c.023.34.303.62.643.644h2.06c1.28 0 2.36-.444 3.24-1.33.88-.886 1.32-1.967 1.32-3.24 0-.34-.28-.62-.62-.62h-2.06c-1.28 0-2.36.444-3.24 1.32-.88.886-1.32 1.967-1.32 3.24 0 .34.28.62.62.62h2.06c.816 0 1.512-.286 2.088-.86-.348.94-1.26 1.62-2.328 1.62h-2.06l-.04-.04V7.77h-.04z"/></svg></span>
+        <span class="cc-ic vk"><svg viewBox="75.6 168.267 298.853 186.48" fill="#fff"><path stroke="none" d="M75.6 168.267H126.747C128.427 253.76 166.133 289.973 196 297.44V168.267H244.16V242C273.653 238.827 304.64 205.227 315.093 168.267H363.253C359.313 187.435 351.46 205.583 340.186 221.579C328.913 237.574 314.461 251.071 297.733 261.227C316.41 270.499 332.907 283.63 346.132 299.751C359.357 315.873 369.01 334.618 374.453 354.747H321.44C316.555 337.262 306.614 321.61 292.865 309.754C279.117 297.899 262.173 290.368 244.16 288.107V354.747H238.373C136.267 354.747 78.0267 284.747 75.6 168.267Z"/></svg></span>
         <p class="cc-value">vk.ru/stasya_mish</p>
       </a>
       <a class="contact-card reveal" style="--d:.16s" href="mailto:asya_mish@mail.ru" aria-label="Email">
@@ -1178,7 +1179,7 @@ footer{background:var(--navy);color:#fff;overflow:clip}
         <p class="cc-value">asya_mish@mail.ru</p>
       </a>
       <a class="contact-card reveal" style="--d:.24s" href="https://www.behance.net/mishyra" target="_blank" rel="noopener" aria-label="Behance">
-        <span class="cc-ic"><svg viewBox="0 0 24 24" fill="#10203E"><path stroke="none" d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.169.095 2.036H15.97c.13 3.211 3.483 3.312 4.588 2.029h3.168zm-7.951-.848h3.45c-.278-1.57-1.673-1.947-1.726-1.973-.652-.292-1.604-.211-2.146.351-.335.348-.511.839-.578 1.622zM7.059 7h5.353c1.092 0 2.479.098 3.277 1.034.647.756.662 1.851.015 2.62-.377.448-.984.701-1.682.865 1.034.197 1.786.624 2.226 1.19.44.566.524 1.344.271 2.153-.246.795-.811 1.408-1.558 1.78-.86.434-1.77.492-2.741.492H7.059V7zm3.001 4h2.05c.656 0 1.176-.043 1.551-.44.271-.284.392-.646.392-1.023 0-.454-.175-.82-.501-1.057-.394-.283-.941-.325-1.587-.325h-1.905V11zm0 4.739h2.316c.733 0 1.279-.106 1.632-.318.435-.26.655-.706.655-1.237 0-.512-.224-.884-.615-1.104-.378-.213-.938-.264-1.672-.264h-2.316v2.923z"/></svg></span>
+        <span class="cc-ic be"><svg viewBox="0 0 24 24" fill="#fff"><path stroke="none" d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.169.095 2.036H15.97c.13 3.211 3.483 3.312 4.588 2.029h3.168zm-7.951-.848h3.45c-.278-1.57-1.673-1.947-1.726-1.973-.652-.292-1.604-.211-2.146.351-.335.348-.511.839-.578 1.622zM7.059 7h5.353c1.092 0 2.479.098 3.277 1.034.647.756.662 1.851.015 2.62-.377.448-.984.701-1.682.865 1.034.197 1.786.624 2.226 1.19.44.566.524 1.344.271 2.153-.246.795-.811 1.408-1.558 1.78-.86.434-1.77.492-2.741.492H7.059V7zm3.001 4h2.05c.656 0 1.176-.043 1.551-.44.271-.284.392-.646.392-1.023 0-.454-.175-.82-.501-1.057-.394-.283-.941-.325-1.587-.325h-1.905V11zm0 4.739h2.316c.733 0 1.279-.106 1.632-.318.435-.26.655-.706.655-1.237 0-.512-.224-.884-.615-1.104-.378-.213-.938-.264-1.672-.264h-2.316v2.923z"/></svg></span>
         <p class="cc-value">behance.net/mishyra</p>
       </a>
     </div>
@@ -1204,7 +1205,7 @@ footer{background:var(--navy);color:#fff;overflow:clip}
       </div>
       <div class="foot-col">
         <h4>Контакты</h4>
-        <a href="https://max.ru/u/f9LHodD0cOJF8k0xDE3sq0G2yYjzhk8GSn_hCYpySbrs9z8RSuSovxPmVow" target="_blank" rel="noopener">max.ru/u/f9LHodD0…</a>
+        <a href="https://clck.ru/3XLxmA" target="_blank" rel="noopener">clck.ru/3XLxmA</a>
         <a href="https://vk.ru/stasya_mish" target="_blank" rel="noopener">vk.ru/stasya_mish</a>
         <a href="mailto:asya_mish@mail.ru">asya_mish@mail.ru</a>
         <a href="https://www.behance.net/mishyra" target="_blank" rel="noopener">behance.net/mishyra</a>
