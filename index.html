@@ -185,10 +185,10 @@ body::after{
 .js .hero-fade{animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) both}
 .js .hf1{animation-delay:.55s}.js .hf2{animation-delay:.7s}.js .hf3{animation-delay:.85s}.js .hf4{animation-delay:1s}
 @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-.hero-visual{position:relative;justify-self:end;margin-left:-52px;z-index:2;top:-32px}
+.hero-visual{position:relative;justify-self:end;margin-left:-52px;z-index:2;top:-22px;width:clamp(280px,30vw,400px);width:min(max(calc(100svh - 340px),390px),600px,44vw)}
 .js .hero-visual{animation:fadeUp .9s .45s cubic-bezier(.2,.7,.2,1) both}
 .arch{
-  position:relative;width:clamp(280px,30vw,400px);aspect-ratio:9/8;
+  position:relative;width:100%;aspect-ratio:1/1;
   border-radius:10px;overflow:hidden;background:linear-gradient(160deg,var(--navy2),var(--navy) 55%,#0E3A46);
   box-shadow:var(--shadow);border:1px solid var(--line);
 }
@@ -550,7 +550,8 @@ footer{background:var(--navy);color:#fff;overflow:clip}
   .burger{display:grid}
   .hero{padding-bottom:92px}
   .hero-grid{grid-template-columns:minmax(0,1fr)}
-  .hero-visual{justify-self:center;margin-top:34px;top:0}
+  .hero-visual{justify-self:center;margin-top:34px;top:0;width:auto}
+  .arch{width:min(72vw,330px)}
   .hero-title{white-space:normal}
   .scroll-hint{display:none}
   .about-grid,.process-grid,.calc-grid{grid-template-columns:minmax(0,1fr)}
